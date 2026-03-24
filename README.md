@@ -34,7 +34,7 @@ This project uses:
 ---
 
 ## 📁 Project Structure
-
+```
 banco-api-tests/
 │
 ├── test/ # Test files
@@ -43,7 +43,7 @@ banco-api-tests/
 ├── package.json # Project configuration
 ├── package-lock.json
 └── .env # Environment variables (must be created)
-
+```
 
 ---
 
@@ -52,9 +52,9 @@ banco-api-tests/
 Before running the tests, create a `.env` file in the root directory.
 
 ### Example:
-
+```
 BASE_URL=http://localhost:3000
-
+```
 
 ### Description:
 
@@ -65,14 +65,14 @@ BASE_URL=http://localhost:3000
 ## ▶️ Running the Tests
 
 ### Install dependencies
-
+```
 npm install
-
+```
 
 ### Run tests
-
+```
 npm test
-
+```
 
 ---
 
