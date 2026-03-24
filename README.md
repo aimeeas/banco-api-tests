@@ -1,4 +1,4 @@
-# 🧪 Banco API Tests
+# 🧪 Banco API Tests (Bank API Tests)
 
 ## 📌 Project Overview
 This project is an automated API testing suite for the **Banco API**, developed by Júlio de Lima.
